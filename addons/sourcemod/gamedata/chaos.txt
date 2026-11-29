@@ -9,7 +9,7 @@
 				"library"	"server"
 				"linux"		"@_ZN9CTFPlayer24PostInventoryApplicationEv"
 				"linux64"	"@_ZN9CTFPlayer24PostInventoryApplicationEv"
-				"windows"	"\x55\x8B\xEC\x83\xEC\x3C\x53\x8B\xD9\x56\x57"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x3C\x53\x8B\xD9\x56\x57\x89\x5D\xF8"
 				"windows64"	"\x48\x8B\xC4\x53\x41\x55\x41\x56\x48\x81\xEC\xB0\x00\x00\x00\x4C\x8B\xF1"
 			}
 			"CTFPlayer::GetMaxHealthForBuffing"
