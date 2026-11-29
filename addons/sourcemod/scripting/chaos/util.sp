@@ -17,12 +17,12 @@ int GetNumEdicts()
 	return nNumEdicts;
 }
 
-any Max(any a, any b)
+int Max(int a, int b)
 {
 	return (a >= b) ? a : b;
 }
 
-any Min(any a, any b)
+int Min(int a, int b)
 {
 	return (a <= b) ? a : b;
 }
