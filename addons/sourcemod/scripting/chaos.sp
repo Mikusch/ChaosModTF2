@@ -12,7 +12,7 @@
 #include <vscript>
 #include <morecolors>
 
-#define PLUGIN_VERSION	"2.1.1"
+#define PLUGIN_VERSION	"2.2.0"
 
 ConVar sm_chaos_enabled;
 ConVar sm_chaos_effect_cooldown;
